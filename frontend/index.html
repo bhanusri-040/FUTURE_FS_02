@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini CRM - Lead Management</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Client Lead Management (Mini CRM)</h1>
+      <p class="subtitle">Manage leads, update status, and track follow-ups.</p>
+
+      <section class="card">
+        <h2>Admin Access</h2>
+        <input id="admin-key" type="password" placeholder="Enter admin key (optional)" />
+      </section>
+
+      <section class="card">
+        <h2>Add Lead</h2>
+        <form id="lead-form">
+          <div class="grid">
+            <input id="name" type="text" placeholder="Client name" required />
+            <input id="email" type="email" placeholder="Email address" required />
+            <input id="source" type="text" placeholder="Lead source (website/form)" required />
+          </div>
+          <button type="submit">Create Lead</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="header-row">
+          <h2>Leads</h2>
+          <button id="refresh-btn" type="button">Refresh</button>
+        </div>
+        <p id="status-msg" class="status-msg"></p>
+        <div id="lead-list" class="lead-list"></div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
